@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0b0b0b;
+    color: #f2f2f2;
+    line-height: 1.5;
+}
+
+header {
+    background: linear-gradient(180deg, #1a0000, #0d0d0d);
+    border-bottom: 3px solid #e61c24;
+    padding: 20px 15px;
+    text-align: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.clover-icon {
+    width: 38px;
+    height: 38px;
+    fill: #0d0d0d;
+    stroke: #ff2a2a;
+    stroke-width: 2;
+    filter: drop-shadow(0 0 6px rgba(255, 42, 42, 0.7));
+}
+
+.logo h1 {
+    font-size: 26px;
+    color: #ff2a2a;
+    text-transform: uppercase;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+    color: #ff2a2a;
+    border-bottom: 2px solid #ff2a2a;
+    padding-bottom: 3px;
+}
+
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 20px;
+    background: #141414;
+    border: 1px solid #2b0a0a;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #ff2a2a;
+    margin: 20px 0 10px;
+    border-bottom: 1px solid #5c0c0c;
+    padding-bottom: 4px;
+}
+
+h2:first-child { margin-top: 0; }
+h3 { color: #ff5c5c; margin-bottom: 5px; }
+p, ul { margin-bottom: 10px; }
+ul { margin-left: 20px; }
+
+.card, .magna-hero, .media-box {
+    background: #1c1c1c;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-left: 4px solid #e61c24;
+    border-radius: 4px;
+}
+
+.magna-hero {
+    background: linear-gradient(135deg, #2b0707, #171717);
+    border-left-width: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #3d1212;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #2e0a0a;
+    color: #ff4d4d;
+}
+
+video {
+    width: 100%;
+    max-width: 720px;
+    border-radius: 6px;
+    border: 2px solid #e61c24;
+    margin-top: 8px;
+}
+
+audio {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 13px;
+}.poster {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    margin: 15px auto 20px;
+    border-radius: 8px;
+    border: 2px solid #e61c24;
+    box-shadow: 0 0 15px rgba(230, 28, 36, 0.35);
+}
